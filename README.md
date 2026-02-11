@@ -1,5 +1,23 @@
 # 💫 About Me:
-I'm Currently Masters student in artificial intelligence and <br>data analytics<br>I'm Currently learning new technologies <br><br>
+👋 Hi there!
+
+🔭 I’m currently working on:
+Building full-stack web applications using React and Node.js.
+
+👯 I’m looking to collaborate on:
+Open-source projects related to web development, AI tools, or productivity apps.
+
+🤝 I’m looking for help with:
+Improving backend architecture and scaling applications.
+
+🌱 I’m currently learning:
+TypeScript, Docker, and cloud deployment (AWS).
+
+💬 Ask me about:
+JavaScript, frontend development, Git, or beginner coding tips.
+
+⚡ Fun fact:
+I debug better at night 🌙 <br><br>
 
 
 # 💻 Tech Stack:
